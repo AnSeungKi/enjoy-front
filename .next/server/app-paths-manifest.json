@@ -1,0 +1,8 @@
+{
+  "/(user)/trips/[id]/edit/page": "app/(user)/trips/[id]/edit/page.js",
+  "/(user)/page": "app/(user)/page.js",
+  "/(user)/trips/new/page": "app/(user)/trips/new/page.js",
+  "/(user)/explore/page": "app/(user)/explore/page.js",
+  "/(user)/trips/page": "app/(user)/trips/page.js",
+  "/(user)/trips/[id]/page": "app/(user)/trips/[id]/page.js"
+}
